@@ -10,7 +10,9 @@ LABELS = {"vendor": "VENDOR", "bill_date": "DATE", "invoice_number": "INVOICE", 
 def extract_bill(text: str) -> dict:
     values = {}
     for field, label in LABELS.items():
-        match = re.search(rf"(?im)^\s*{label}\s*:\s*(.*?)\s*$", text)
+        # Match horizontal spacing only so an empty value cannot consume the
+        # next labeled field on the following line. Keep CRLF files supported.
+        match = re.search(rf"(?im)^[ \t]*{label}[ \t]*:[ \t]*([^\r\n]*)\r?$", text)
         if match:
             val = match.group(1).strip()
             if field == "amount":
