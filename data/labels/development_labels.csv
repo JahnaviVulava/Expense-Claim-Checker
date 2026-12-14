@@ -1,0 +1,71 @@
+claim_id,decision,issue_codes,policy_references,explanation
+CLM-0004,REJECT,B8,B8,Combined daily meal expenditure ₹1494.36 exceeds ₹1200.00 (claims ₹1494.36 + history ₹0.00); all affected meal claims for this employee/date are rejected
+CLM-0005,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0007,REJECT,B1|B3|B7,B1|B3|B7,Missing required field: invoice_number; Bill is missing invoice_number; Hotel claim ₹6795.91 exceeds synthetic cap ₹5000.00
+CLM-0009,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0010,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0011,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0012,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0013,NEEDS_INFO,B1,B1,Missing required field: trip_purpose
+CLM-0014,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0015,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0016,REJECT,B7,B7,Hotel claim ₹5537.16 exceeds synthetic cap ₹5000.00
+CLM-0017,REJECT,B7,B7,Cab claim ₹2043.02 exceeds synthetic cap ₹1500.00
+CLM-0018,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0020,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0021,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0023,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0024,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0025,REJECT,B7,B7,Cab claim ₹1529.16 exceeds synthetic cap ₹1500.00
+CLM-0026,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0027,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0029,REJECT,B1|B3|B8,B1|B3|B8,Missing required field: invoice_number; Bill is missing invoice_number; Combined daily meal expenditure ₹1732.06 exceeds ₹1200.00 (claims ₹1732.06 + history ₹0.00); all affected meal claims for this employee/date are rejected
+CLM-0030,REJECT,B7,B7,Cab claim ₹2069.09 exceeds synthetic cap ₹1500.00
+CLM-0033,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0035,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0036,REJECT,B7,B7,Hotel claim ₹5480.22 exceeds synthetic cap ₹5000.00
+CLM-0037,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0040,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0041,REJECT,B8,B8,Combined daily meal expenditure ₹1548.99 exceeds ₹1200.00 (claims ₹1548.99 + history ₹0.00); all affected meal claims for this employee/date are rejected
+CLM-0043,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0044,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0045,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0047,REJECT,B7,B7,Cab claim ₹1644.72 exceeds synthetic cap ₹1500.00
+CLM-0048,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0050,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0051,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0052,REJECT,B7,B7,Cab claim ₹1759.51 exceeds synthetic cap ₹1500.00
+CLM-0053,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0056,REJECT,B7,B7,Cab claim ₹1654.25 exceeds synthetic cap ₹1500.00
+CLM-0057,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0059,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0060,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0061,NEEDS_INFO,B1|B3,B1|B3,Missing required field: invoice_number; Bill is missing invoice_number
+CLM-0062,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0063,REJECT,B7,B7,Cab claim ₹1773.21 exceeds synthetic cap ₹1500.00
+CLM-0065,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0066,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0068,REJECT,B7,B7,Cab claim ₹2102.00 exceeds synthetic cap ₹1500.00
+CLM-0071,REJECT,B8,B8,Combined daily meal expenditure ₹1718.23 exceeds ₹1200.00 (claims ₹1718.23 + history ₹0.00); all affected meal claims for this employee/date are rejected
+CLM-0073,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0074,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0075,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0076,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0077,NEEDS_INFO,B1,B1,Missing required field: trip_purpose
+CLM-0078,REJECT,B8,B8,Combined daily meal expenditure ₹1548.06 exceeds ₹1200.00 (claims ₹1548.06 + history ₹0.00); all affected meal claims for this employee/date are rejected
+CLM-0080,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0081,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0082,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0083,REJECT,B8,B8,Combined daily meal expenditure ₹1592.06 exceeds ₹1200.00 (claims ₹1592.06 + history ₹0.00); all affected meal claims for this employee/date are rejected
+CLM-0084,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0086,REJECT,B8,B8,Combined daily meal expenditure ₹1435.43 exceeds ₹1200.00 (claims ₹1435.43 + history ₹0.00); all affected meal claims for this employee/date are rejected
+CLM-0087,REJECT,B7,B7,Cab claim ₹1706.58 exceeds synthetic cap ₹1500.00
+CLM-0088,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0089,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0090,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0092,REJECT,B7,B7,Cab claim ₹1871.29 exceeds synthetic cap ₹1500.00
+CLM-0093,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0096,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0097,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0099,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.
+CLM-0100,APPROVE,B0,B0,Required claim and receipt checks pass; no synthetic benchmark policy violation was found.

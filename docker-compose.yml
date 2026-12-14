@@ -1,0 +1,14 @@
+# Optional PostgreSQL service for the hackathon implementation.
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: expenses
+      POSTGRES_USER: expenses_user
+      POSTGRES_PASSWORD: local_dev_only
+    ports:
+      - "5432:5432"
+    volumes:
+      - expense_pgdata:/var/lib/postgresql/data
+volumes:
+  expense_pgdata:
